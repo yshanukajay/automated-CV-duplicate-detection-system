@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/candidatetable.tsx","./src/components/comparisonmodal.tsx","./src/components/dashboardstats.tsx","./src/components/reportexport.tsx","./src/components/similaritytable.tsx","./src/components/uploadzone.tsx","./src/types/index.ts"],"version":"5.9.3"}

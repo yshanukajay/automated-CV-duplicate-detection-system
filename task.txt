@@ -1,0 +1,16 @@
+Project: Automated CV Duplicate Detection System
+
+Project Description:
+Develop a recruitment system that automatically identifies duplicate CVs and similar candidate profiles. The system should help HR and recruitment teams avoid processing the same candidate multiple times by comparing uploaded CVs using NLP and text similarity techniques.
+
+Main Requirements:
+* Allow users to upload multiple CVs (PDF, DOCX).
+* Extract candidate information and text from CVs.
+* Identify duplicate candidate profiles.
+* Compare CVs using NLP and similarity matching techniques (TF-IDF and Cosine Similarity).
+* Display similarity percentages between CVs.
+* Flag potentially duplicated CVs for HR review.
+* Generate a report showing duplicate and similar candidate profiles.
+
+Expected Output:
+A working web-based application that allows recruitment teams to upload CVs, identify potential duplicates, review similarity scores and download duplicate detection reports.
